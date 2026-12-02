@@ -1,2 +1,2 @@
-22
-firmware.bin
+23
+firmware_b23.bin
