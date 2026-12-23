@@ -1,2 +1,2 @@
-28
-firmware_b28.bin
+50
+firmware_b50.bin
